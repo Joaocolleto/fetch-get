@@ -1,0 +1,17 @@
+{
+    "users" : [
+        {"id": "1", 
+        "Name": "Joao vitor",
+         "email" : "joao@gmail.com" },
+        
+         {"id": "2", 
+        "Name": "Jose",
+         "email" : "jose@gmail.com" },
+
+         {"id": "3", 
+        "Name": "Jonas",
+         "email" : "jonas@gmail.com" }
+        
+        ]
+    
+}
